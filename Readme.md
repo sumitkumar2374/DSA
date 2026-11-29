@@ -1,11 +1,3 @@
-# Here are the commit list to graph contribution
-
-- 1st/2nd commit
-- 3rd commit list to attach some imp file's
-- 4th commit list to preview
-- 5th commit list to check
-- 6th commit list to change 
-
 # 💻 Data Structures & Algorithms in C++
 
 Welcome to my **Data Structures and Algorithms (DSA)** repository! 🚀
