@@ -3,7 +3,8 @@
 - 1st/2nd commit
 - 3rd commit list for add some imp file
 - 4th commit list preview
-- 5th commit list for check 
+- 5th commit list for check
+- 6th commit list for change 
 
 # 💻 Data Structures & Algorithms in C++
 
